@@ -1,0 +1,9 @@
+{
+  "name": "CallForge AI",
+  "short_name": "CallForge",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d18",
+  "theme_color": "#090d18",
+  "description": "Create AI video-call style clips."
+}
